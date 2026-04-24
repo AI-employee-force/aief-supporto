@@ -1,0 +1,31 @@
+{
+  "id": "supporto",
+  "slug": "supporto",
+  "name": "Supporto",
+  "roleTitle": "Customer Support Agent",
+  "version": "0.1.0",
+  "category": "support",
+  "status": "draft",
+  "description": "Supporto is the AI Customer Support agent, triaging support tickets, answering FAQs, and resolving customer issues.",
+  "ownerTeam": "@AI-employee-force/agent-supporto-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/supporto",
+    "cli": "aief supporto"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
